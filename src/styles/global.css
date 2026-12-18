@@ -492,20 +492,6 @@ nav .nav-links a:hover::after {
   transform: translateX(4px);
 }
 
-/* ===== Footer ===== */
-footer {
-  padding: 3rem 0;
-  border-top: 1px solid var(--line);
-  text-align: center;
-}
-
-footer p {
-  font-family: var(--font-mono);
-  font-size: 0.75rem;
-  color: var(--text-muted);
-  letter-spacing: 0.05em;
-}
-
 /* ===== Responsive ===== */
 @media (max-width: 640px) {
   .container {
