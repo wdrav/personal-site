@@ -2,8 +2,6 @@
 
 # will.dravenstott.com
 
-My personal site. It has my projects and experience, and the background is a WebGL skyline that changes from New York to Boulder to Denver as you scroll.
-
 [![Deploy](https://github.com/wdrav/personal-site/actions/workflows/deploy.yml/badge.svg)](https://github.com/wdrav/personal-site/actions/workflows/deploy.yml)
 [![Astro](https://img.shields.io/badge/Astro-5-BC52EE?logo=astro&logoColor=white)](https://astro.build)
 [![Three.js](https://img.shields.io/badge/Three.js-r187-000000?logo=threedotjs&logoColor=white)](https://threejs.org)
