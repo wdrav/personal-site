@@ -592,6 +592,25 @@ nav .nav-links a:hover::after {
   grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
 }
 
+/* Two rows for four projects: a wide first card beside a narrow one, then two halves */
+@media (min-width: 900px) {
+  .projects .projects-grid {
+    grid-template-columns: repeat(6, 1fr);
+  }
+
+  .projects .project-card {
+    grid-column: span 3;
+  }
+
+  .projects .project-card:nth-child(1) {
+    grid-column: span 4;
+  }
+
+  .projects .project-card:nth-child(2) {
+    grid-column: span 2;
+  }
+}
+
 .projects .project-card {
   padding: 1.4rem 1.5rem;
   background: rgba(10, 10, 15, 0.5);
