@@ -6,6 +6,13 @@ const base = import.meta.env.BASE_URL.replace(/\/?$/, "/");
 
 const projects = [
   {
+    label: "Web App · Live 3D",
+    title: "JFK Diorama",
+    text: "A live miniature of JFK airport in the browser. Real planes move across it from ADS-B data, painted in their airlines' liveries, over terminals and runways built from OpenStreetMap.",
+    tech: ["Three.js", "JavaScript", "Python", "Cloudflare Workers"],
+    links: [{ text: "jfkdiorama.com", href: "https://jfkdiorama.com" }],
+  },
+  {
     label: "Startup · 2024–2025",
     title: "Measures AI",
     text: "Co-founded a Boulder startup that mined sales calls and emails for what drives deals. Built the NLP engine and React front end; raised $100K+.",
@@ -20,16 +27,6 @@ const projects = [
     links: [
       { text: "GitHub", href: "https://github.com/SynBioDex/Excel-to-SBOL" },
       { text: "PyPI", href: "https://pypi.org/project/excel2sbol/" },
-    ],
-  },
-  {
-    label: "macOS App · Swift",
-    title: "Book Finder",
-    text: "A macOS menu bar app that searches Standard Ebooks, Project Gutenberg, Wikisource, Z-Library, the Internet Archive and Open Library for EPUBs and saves them to your Downloads folder.",
-    tech: ["Swift", "SwiftUI"],
-    links: [
-      { text: "Download .zip", href: "https://github.com/wdrav/bookfinder/archive/refs/heads/main.zip" },
-      { text: "GitHub", href: "https://github.com/wdrav/bookfinder" },
     ],
   },
   {
